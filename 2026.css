@@ -1,0 +1,23 @@
+body{
+    background-color: white;
+}
+.op{
+    text-align: center;
+}
+
+h1{
+    text-align: center;
+
+}
+h2{
+text-align: center;
+font-style: italic;
+border-style: double;
+border-width: 10px;
+border-radius: 200px;
+border-start-end-radius: 20
+}
+.ol{
+    background-color: azure;
+    font-style: italic;
+}
