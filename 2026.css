@@ -1,5 +1,5 @@
 body{
-background-color: rgb(127, 82, 49);
+background-color: #003865;
 }
 .op{
     text-align: center;
@@ -15,18 +15,21 @@ font-style: italic;
 border-style: double;
 border-width: 10px;
 border-radius: 200px; 
-border-color: rgb(164, 164, 94);
-background-color: rgb(99, 51, 51);
+background-color: #f8c626;
+border-color: burlywood;
 border-width: 40%;
 color: white;
 border-left: 5px;
 border-top: 40px;
 }
 .ol{
-    background-color: rgb(183, 232, 232);
+    background-color: #003865;
     font-style: italic;
+    color: white;
 }
 p{
     
-    color: azure;
+    color: #fff;
+    font-family:Arial, Helvetica, sans-serif;
+    background-color: #003865;
 }
