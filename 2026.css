@@ -1,5 +1,5 @@
 body{
-    background-color: white;
+background-color: rgb(127, 82, 49);
 }
 .op{
     text-align: center;
@@ -14,10 +14,19 @@ text-align: center;
 font-style: italic;
 border-style: double;
 border-width: 10px;
-border-radius: 200px;
-border-start-end-radius: 20
+border-radius: 200px; 
+border-color: rgb(164, 164, 94);
+background-color: rgb(99, 51, 51);
+border-width: 40%;
+color: white;
+border-left: 5px;
+border-top: 40px;
 }
 .ol{
-    background-color: azure;
+    background-color: rgb(183, 232, 232);
     font-style: italic;
+}
+p{
+    
+    color: azure;
 }
